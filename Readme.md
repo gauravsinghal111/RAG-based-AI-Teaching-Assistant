@@ -3,7 +3,7 @@
 Move all your video files to the videos folder.
 
 ## Step 2 - Convert videos to mp3
-Convert all the video files to mp3 by ruunning video_to_mp3.
+Convert all the video files to mp3 by running video_to_mp3.
 
 ## Step 3 - Convert mp3 to json 
 Convert all the mp3 files to json by ruunning mp3_to_json.
